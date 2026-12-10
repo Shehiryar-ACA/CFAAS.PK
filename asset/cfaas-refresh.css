@@ -46,3 +46,35 @@ footer p{color:#e8eef2!important;margin:0}
  main{width:calc(100% - 24px)}
  .service-box,.card,.blog-card,.template-card,.info-card{padding:18px!important}
 }
+
+
+/* Consistent CFAAS header and reliable dropdown interaction */
+header{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:82px;z-index:1000}
+header .logo-container{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+header .logo-icon{display:block;width:34px;height:34px;object-fit:contain;margin:0}
+header .logo img{display:block;width:clamp(132px,13vw,164px);max-width:none;height:auto}
+header nav{display:flex;align-items:center;justify-content:flex-end;gap:4px;flex-wrap:nowrap;margin:0}
+header .nav-item{position:relative;margin:0!important;padding:0}
+header .nav-item>a{display:flex;align-items:center;gap:7px;min-height:44px;padding:10px 13px!important;border-radius:8px;color:#fff!important;font-size:14px;font-weight:650;white-space:nowrap}
+header .nav-item>a[href="#"]::after{content:"";width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .18s ease}
+header .nav-item:hover>a[href="#"]::after,header .nav-item:focus-within>a[href="#"]::after{transform:rotate(225deg) translate(-1px,-1px)}
+header .nav-item>a:hover,header .nav-item:focus-within>a{background:rgba(255,255,255,.11);color:#fff!important}
+header .dropdown{display:none;position:absolute;top:100%;left:0;min-width:238px;padding:8px;background:#fff;color:var(--cfaas-ink);border:1px solid #e4ebf0;border-radius:10px;box-shadow:0 16px 38px rgba(5,20,35,.2);z-index:1100}
+header .nav-item:hover>.dropdown,header .nav-item:focus-within>.dropdown{display:block}
+header .dropdown a{display:block;width:100%;padding:10px 12px;color:#314557!important;border-radius:7px;font-size:13px;line-height:1.4;text-decoration:none;white-space:normal}
+header .dropdown a:hover,header .dropdown a:focus-visible{background:#eaf6f5;color:#087f7b!important}
+header nav a{transition:background .18s ease,color .18s ease}
+@media(max-width:900px){header{gap:14px;padding-inline:18px!important}header nav{gap:0}header .nav-item>a{padding:9px 8px!important;font-size:12px}}
+@media(max-width:700px){
+ header{position:sticky!important;top:0;min-height:0;flex-wrap:wrap;padding:10px 16px!important}
+ header .logo-icon{width:30px;height:30px}
+ header .logo img{width:136px}
+ header nav{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin-top:8px}
+ header .nav-item{min-width:0}
+ header .nav-item>a{justify-content:center;min-height:40px;padding:8px 5px!important;font-size:12px}
+ header .dropdown{position:static;min-width:0;margin:2px 0 6px;box-shadow:none;border-radius:8px;border-color:rgba(255,255,255,.15)}
+ header .nav-item:hover>.dropdown,header .nav-item:focus-within>.dropdown{display:block}
+ header .dropdown a{font-size:12px;padding:9px}
+ main{margin-top:24px!important}
+}
+@media(max-width:420px){header nav{grid-template-columns:repeat(2,minmax(0,1fr))}}
