@@ -49,9 +49,17 @@
       border-bottom: 1px solid rgba(255,255,255,.10);
     }
     .nav-wrap { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
-    .brand { display: inline-flex; align-items: center; flex: 0 0 auto; }
-    .brand img { width: 184px; height: auto; }
-    .site-nav { display: flex; align-items: center; gap: 6px; }
+     .brand { display: inline-flex; align-items: center; gap: 10px; flex: 0 0 auto; }
+    .brand img { width: 164px; height: auto; }
+    .brand img.brand-icon { width: 34px; height: 34px; object-fit: contain; }
+     .site-nav { display: flex; align-items: center; gap: 6px; }
+    .site-nav .nav-item { position: relative; }
+    .site-nav .nav-item > a { display: flex; align-items: center; gap: 7px; }
+    .site-nav .nav-item > a[href="#"]::after { content: ""; width: 7px; height: 7px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg) translateY(-2px); }
+    .site-nav .dropdown { display: none; position: absolute; top: 100%; left: 0; min-width: 238px; padding: 8px; background: #fff; border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 16px 38px rgba(5,20,35,.2); z-index: 30; }
+    .site-nav .nav-item:hover > .dropdown, .site-nav .nav-item:focus-within > .dropdown { display: block; }
+    .site-nav .dropdown a { display: block; padding: 10px 12px; color: var(--ink); border-radius: 7px; white-space: normal; }
+    .site-nav .dropdown a:hover, .site-nav .dropdown a:focus-visible { background: #EAF6F5; color: var(--teal-dark); }
     .site-nav a {
       color: rgba(255,255,255,.88); text-decoration: none; font-size: 14px;
       font-weight: 600; padding: 11px 13px; border-radius: 8px; transition: background .2s, color .2s;
@@ -138,7 +146,8 @@
     :focus-visible { outline: 3px solid #79D8D1; outline-offset: 3px; }
     @media (max-width: 980px) {
       .nav-wrap { min-height: 74px; }
-      .brand img { width: 160px; }
+       .brand img { width: 145px; }
+      .brand img.brand-icon { width: 30px; height: 30px; }
       .site-nav a { padding-inline: 9px; font-size: 13px; }
       .services-grid { grid-template-columns: repeat(2, 1fr); }
       .about-grid { gap: 38px; }
@@ -146,9 +155,15 @@
     @media (max-width: 720px) {
       .container { width: min(100% - 36px, var(--content)); }
       .nav-wrap { min-height: 70px; flex-wrap: wrap; gap: 0; }
-      .brand img { width: 150px; }
+       .brand img { width: 132px; }
+      .brand img.brand-icon { width: 28px; height: 28px; }
       .menu-label { display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; color: #fff; border: 1px solid rgba(255,255,255,.35); border-radius: 8px; cursor: pointer; font-size: 22px; }
-      .site-nav { display: none; flex: 0 0 100%; align-items: stretch; flex-direction: column; padding: 8px 0 16px; }
+       .site-nav { display: none; flex: 0 0 100%; align-items: stretch; flex-direction: column; padding: 8px 0 16px; }
+      .site-nav .nav-item { width: 100%; }
+      .site-nav .nav-item > a { width: 100%; }
+      .site-nav .dropdown { position: static; min-width: 0; margin: 2px 0 6px; box-shadow: none; border-radius: 8px; }
+      .site-nav .dropdown a { color: var(--ink); }
+      .site-nav .nav-item:hover > .dropdown, .site-nav .nav-item:focus-within > .dropdown { display: block; }
       .site-nav a { padding: 12px 10px; }
       .site-nav .nav-cta { margin: 6px 0 0; text-align: center; }
       .menu-toggle:checked ~ .site-nav { display: flex; }
@@ -177,17 +192,16 @@
   <header class="site-header">
     <div class="container nav-wrap">
       <a class="brand" href="index.html" aria-label="CFAAS home">
+        <img class="brand-icon" src="asset/Icon.ico" alt="">
         <img src="asset/logo.jpg" alt="CFAAS Chartered Financial Accounting and Advisory Services">
       </a>
       <input class="menu-toggle" type="checkbox" id="menu-toggle" aria-label="Toggle navigation">
       <label class="menu-label" for="menu-toggle" aria-hidden="true">☰</label>
       <nav class="site-nav" aria-label="Main navigation">
         <a href="index.html" aria-current="page">Home</a>
-        <a href="about_overview.html">About</a>
-        <a href="services_audit_assurance.html">Audit Support</a>
-        <a href="services_accounting.html">Accounting</a>
-        <a href="services_outsourcing.html">Outsourcing</a>
-        <a href="resources_blogs.html">Insights</a>
+        <div class="nav-item"><a href="#">About</a><div class="dropdown"><a href="about_overview.html">Overview</a><a href="about_leadership.html">Leadership</a></div></div>
+        <div class="nav-item"><a href="#">Services</a><div class="dropdown"><a href="services_audit_assurance.html">Audit &amp; Assurance Support</a><a href="services_accounting.html">Accounting</a><a href="services_advisory.html">Advisory &amp; Compliance</a><a href="services_outsourcing.html">Outsourcing &amp; Back Office</a></div></div>
+        <div class="nav-item"><a href="#">Resources</a><div class="dropdown"><a href="resources_blogs.html">Insights &amp; Articles</a><a href="resources_info.html">Latest Information</a><a href="resources_templates.html">Sample Templates</a></div></div>
         <a class="nav-cta" href="contact.html">Contact CFAAS</a>
       </nav>
     </div>
