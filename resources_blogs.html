@@ -1,260 +1,80 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CFAAS Insights | Accounting, Audit and Finance Articles</title>
-    <meta name="description" content="Practical insights from CFAAS on accounting, audit methodology, financial reporting, compliance and outsourcing.">
-    <meta name="theme-color" content="#10243A">
-    <link rel="icon" href="asset/Icon.ico" type="image/x-icon">
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f5f5f5;
-        }
-
-        header {
-            background-color: #003366;
-            color: white;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 10px 20px;
-            position: fixed;
-            width: 100%;
-            top: 0;
-            z-index: 1000;
-        }
-
-        .logo-container {
-            display: flex;
-            align-items: center;
-        }
-
-        .logo-icon {
-            width: 40px;
-            height: auto;
-            margin-right: 10px;
-        }
-
-        .logo img {
-            width: 150px;
-            height: auto;
-        }
-
-        nav {
-            display: flex;
-        }
-
-        .nav-item {
-            position: relative;
-            margin: 0 20px;
-            cursor: pointer;
-        }
-
-        .nav-item > a {
-            color: white;
-            text-decoration: none;
-            padding: 10px 15px;
-            display: inline-block;
-        }
-
-        .nav-item > a:hover {
-            background-color: #00509e;
-            border-radius: 5px;
-        }
-
-        .dropdown {
-            display: none;
-            position: absolute;
-            top: 40px;
-            left: 0;
-            background-color: white;
-            color: black;
-            min-width: 200px;
-            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
-            border-radius: 5px;
-        }
-
-        .dropdown a {
-            display: block;
-            padding: 10px;
-            text-decoration: none;
-            color: #003366;
-        }
-
-        .dropdown a:hover {
-            background-color: #f0f0f0;
-        }
-
-        .nav-item:hover .dropdown {
-            display: block;
-        }
-
-        main {
-            margin-top: 80px;
-            padding: 20px;
-            background-color: #ffffff;
-            max-width: 1200px;
-            margin: 80px auto 0;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-            border-radius: 10px;
-        }
-
-        footer {
-            background-color: #003366;
-            color: white;
-            text-align: center;
-            padding: 15px 0;
-            margin-top: 20px;
-        }
-    </style>
-    <link rel="stylesheet" href="asset/cfaas-refresh.css?v=20261214b">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CFAAS Insights | Accounting, Finance and Audit Support</title>
+  <meta name="description" content="Explore practical perspectives from CFAAS on accounting, outsourced finance, audit support, financial reporting, governance and professional practice.">
+  <meta name="theme-color" content="#10243A">
+  <link rel="icon" href="asset/Icon.ico" type="image/x-icon">
+  <link rel="canonical" href="https://www.cfaas.com.pk/resources_blogs.html">
+  <link rel="stylesheet" href="asset/cfaas-refresh.css?v=20261214c">
+  <style>
+    .insights-hero{background:linear-gradient(120deg,#10243A,#173c55);color:#fff;border-radius:22px;padding:clamp(28px,5vw,58px);margin-bottom:34px;position:relative;overflow:hidden}
+    .insights-hero:after{content:"";position:absolute;width:280px;height:280px;border:1px solid rgba(255,255,255,.14);border-radius:50%;right:-80px;top:-110px;box-shadow:0 0 0 28px rgba(255,255,255,.035),0 0 0 58px rgba(255,255,255,.025)}
+    .insights-hero h1{color:#fff!important;max-width:760px;margin:0 0 14px}
+    .insights-hero p{color:#e8eef2!important;max-width:720px;margin:0;font-size:1.08rem}
+    .insights-eyebrow{color:#8ce1d9!important;text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;font-weight:800;margin-bottom:12px}
+    .featured-article{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:stretch;background:#fff;border:1px solid #e2eaf0;border-radius:20px;overflow:hidden;box-shadow:0 14px 36px rgba(16,36,58,.08)}
+    .featured-copy{padding:clamp(24px,4vw,42px)}
+    .featured-copy h2{margin:10px 0 14px}
+    .featured-copy p{color:#526475}
+    .article-meta{display:flex;gap:12px;flex-wrap:wrap;color:#718191;font-size:.88rem;font-weight:650}
+    .article-tag{display:inline-block;background:#e7f6f4;color:#087f7b;border-radius:30px;padding:5px 11px;font-size:.78rem;font-weight:800}
+    .featured-art{background:linear-gradient(145deg,#10243A,#1d5262);min-height:300px;display:flex;align-items:center;justify-content:center;padding:32px;position:relative;overflow:hidden}
+    .featured-art:before,.featured-art:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.18);border-radius:50%;width:240px;height:240px}
+    .featured-art:after{width:170px;height:170px}
+    .featured-art-mark{position:relative;z-index:1;text-align:center;color:#fff;font-size:clamp(2rem,5vw,3.5rem);font-weight:800;letter-spacing:-.06em;line-height:1.05}
+    .featured-art-mark span{display:block;color:#8ce1d9;font-size:.9rem;letter-spacing:.18em;margin-top:14px}
+    .article-link{display:inline-flex;align-items:center;gap:8px;margin-top:12px;color:#087f7b;font-weight:800;text-decoration:none}
+    .article-link:hover{text-decoration:underline}
+    @media(max-width:760px){.featured-article{grid-template-columns:1fr}.featured-art{min-height:210px;order:-1}}
+  </style>
 </head>
 <body>
-    <header>
-        <div class="logo-container">
-            <img class="logo-icon" src="asset/Icon.ico" alt="CFAAS Icon">
-            <div class="logo">
-                <img src="asset/logo.jpg" alt="CFAAS Logo">
-            </div>
-        </div>
-        <nav>
-            <div class="nav-item">
-                <a href="index.html">Home</a>
-            </div>
-            <div class="nav-item">
-                <a href="#">About</a>
-                <div class="dropdown">
-                    <a href="about_overview.html">Overview</a>
-                    <a href="about_leadership.html">Leadership</a>
-                </div>
-            </div>
-            <div class="nav-item">
-                <a href="#">Services</a>
-                <div class="dropdown">
-                    <a href="services_audit_assurance.html">Audit & Assurance</a>
-                    <a href="services_accounting.html">Accounting</a>
-                    <a href="services_advisory.html">Advisory & Compliance</a>
-                    <a href="services_outsourcing.html">Outsourcing & Back Office</a>
-                </div>
-            </div>
-            <div class="nav-item">
-                <a href="#">Resources</a>
-                <div class="dropdown">
-                    <a href="resources_blogs.html">Blogs</a>
-                    <a href="resources_info.html">Latest Info</a>
-                    <a href="resources_templates.html">Sample Templates</a>
-                </div>
-            </div>
-            <div class="nav-item">
-                <a class="nav-cta" href="contact.html">Contact CFAAS</a>
-            </div>
-        </nav>
-    </header>
-
-    
-    <main>
-        <h1>Blogs</h1>
-        <p>Read the latest articles on finance, accounting, and advisory services. Stay updated with industry trends and best practices.</p>
-        <ul>
-            <li><a href="#">Understanding Financial Statements</a></li>
-            <li><a href="#">The Importance of Internal Controls</a></li>
-            <li><a href="#">How to Manage Tax Liabilities</a></li>
-        </ul>
-        <p><strong> Stay Tuned for any updates .</strong></p>
-    </main>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-    
-    <footer class="site-footer">
+  <header>
+    <div class="logo-container">
+      <img class="logo-icon" src="asset/Icon.ico" alt="CFAAS icon">
+      <div class="logo"><a href="index.html"><img src="asset/logo.jpg" alt="CFAAS logo"></a></div>
+    </div>
+    <nav>
+      <div class="nav-item"><a href="index.html">Home</a></div>
+      <div class="nav-item"><a href="#">About</a><div class="dropdown"><a href="about_overview.html">Overview</a><a href="about_leadership.html">Leadership</a></div></div>
+      <div class="nav-item"><a href="#">Services</a><div class="dropdown"><a href="services_audit_assurance.html">Audit &amp; Assurance</a><a href="services_accounting.html">Accounting</a><a href="services_advisory.html">Advisory &amp; Compliance</a><a href="services_outsourcing.html">Outsourcing &amp; Back Office</a></div></div>
+      <div class="nav-item"><a href="#">Resources</a><div class="dropdown"><a href="resources_blogs.html">Blogs</a><a href="resources_info.html">Latest Info</a><a href="resources_templates.html">Sample Templates</a></div></div>
+      <div class="nav-item"><a class="nav-cta" href="contact.html">Contact CFAAS</a></div>
+    </nav>
+  </header>
+  <main class="insights-main">
+    <section class="insights-hero">
+      <div class="insights-eyebrow">CFAAS Insights &amp; Perspectives</div>
+      <h1>Knowledge for better financial decisions and stronger professional practice.</h1>
+      <p>Practical perspectives on accounting, financial reporting, audit support, outsourced finance and the issues shaping professional services.</p>
+    </section>
+    <div class="article-meta" style="margin:0 0 14px"><span>Featured article</span><span>•</span><span>Introducing CFAAS</span></div>
+    <article class="featured-article">
+      <div class="featured-copy">
+        <span class="article-tag">About CFAAS</span>
+        <h2>Introducing CFAAS: Your Professional Partner in Accounting, Finance and Audit Support</h2>
+        <p>Who we are, whom we support and how we approach professional delivery. An introduction to CFAAS, our services, our white-label model and the principles that guide our work with businesses and international accounting practices.</p>
+        <div class="article-meta"><span>By CFAAS Editorial Team</span><span>6–8 min read</span></div>
+        <a class="article-link" href="blog_introducing_cfaas.html">Read the article <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="featured-art" aria-label="CFAAS editorial artwork">
+        <div class="featured-art-mark">CFAAS<span>ACCOUNTING · FINANCE · ADVISORY</span></div>
+      </div>
+    </article>
+  </main>
+  <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="index.html" aria-label="CFAAS home"><img src="asset/logo.jpg" alt="CFAAS"></a>
-          <p>Chartered Financial Accounting and Advisory Services. Professional audit support, accounting and outsourced finance services.</p>
-        </div>
-        <div class="footer-column">
-          <h3>Explore</h3>
-          <a href="about_overview.html">About CFAAS</a>
-          <a href="services_audit_assurance.html">Audit Support</a>
-          <a href="services_accounting.html">Accounting</a>
-          <a href="services_outsourcing.html">Outsourcing</a>
-          <a href="resources_blogs.html">Insights &amp; Articles</a>
-        </div>
-        <div class="footer-column">
-          <h3>Get in touch</h3>
-          <a href="contact.html">Contact page</a>
-          <a href="mailto:admin@cfaas.com.pk">admin@cfaas.com.pk</a>
-          <a href="mailto:shehiryar@cfaas.com.pk">shehiryar@cfaas.com.pk</a>
-          <a href="https://www.linkedin.com/company/cfaas-pk/home/?viewAsMember=true" target="_blank" rel="noopener noreferrer">CFAAS on LinkedIn</a>
-        </div>
+        <div class="footer-brand"><a href="index.html" aria-label="CFAAS home"><img src="asset/logo.jpg" alt="CFAAS"></a><p>Chartered Financial Accounting and Advisory Services. Professional audit support, accounting and outsourced finance services.</p></div>
+        <div class="footer-column"><h3>Explore</h3><a href="about_overview.html">About CFAAS</a><a href="services_audit_assurance.html">Audit Support</a><a href="services_accounting.html">Accounting</a><a href="services_outsourcing.html">Outsourcing</a><a href="resources_blogs.html">Insights &amp; Articles</a></div>
+        <div class="footer-column"><h3>Get in touch</h3><a href="contact.html">Contact page</a><a href="mailto:admin@cfaas.com.pk">admin@cfaas.com.pk</a><a href="mailto:shehiryar@cfaas.com.pk">shehiryar@cfaas.com.pk</a><a href="https://www.linkedin.com/company/cfaas-pk/home/?viewAsMember=true" target="_blank" rel="noopener noreferrer">CFAAS on LinkedIn</a></div>
       </div>
-      <div class="footer-bottom">
-        <span>© <span class="copyright-year">2026</span> CFAAS. All rights reserved.</span>
-        <span>Chartered Financial Accounting &amp; Advisory Services</span>
-      </div>
+      <div class="footer-bottom"><span>© <span class="copyright-year">2026</span> CFAAS. All rights reserved.</span><span>Chartered Financial Accounting &amp; Advisory Services</span></div>
     </div>
   </footer>
-<script>
-    document.querySelectorAll(".copyright-year").forEach(function (element) {
-      element.textContent = new Date().getFullYear();
-    });
-  </script>
+  <script>document.querySelectorAll(".copyright-year").forEach(function(e){e.textContent=new Date().getFullYear();});</script>
 </body>
 </html>
