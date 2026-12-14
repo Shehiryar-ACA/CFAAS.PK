@@ -493,3 +493,61 @@ main .overview-text{
 main .about{
   background:#f1f5f7!important;
 }
+
+
+/* Unified full-width page system: align interior pages with the homepage */
+:root{--cfaas-page-width:1160px;--cfaas-wide-width:1280px}
+body{background:#fff!important;overflow-x:hidden}
+main{display:block!important;width:100%!important;max-width:none!important;margin:0 auto!important;padding:0 0 64px!important;background:#fff!important}
+main>*{width:min(var(--cfaas-page-width),calc(100% - 48px))!important;max-width:var(--cfaas-page-width)!important;margin-left:auto!important;margin-right:auto!important}
+main>h1:first-child{padding-top:58px!important;margin-bottom:18px!important}
+main>p:first-of-type{margin-top:0!important;margin-bottom:28px!important}
+main>section.hero,main>section.insights-hero,main>section.updates-hero,main>section.article-hero{width:100%!important;max-width:none!important;min-height:480px;display:flex;flex-direction:column;justify-content:center;margin:0!important;padding:clamp(64px,8vw,112px) max(24px,calc((100% - var(--cfaas-page-width))/2))!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+main>section.hero{min-height:540px;background-position:center!important;background-size:cover!important}
+main>section.hero h1{max-width:780px!important;font-size:clamp(2.25rem,4.8vw,3.8rem)!important;line-height:1.12!important}
+main>section.hero p{max-width:720px!important;font-size:clamp(1rem,1.5vw,1.12rem)!important}
+main>section.about{width:100%!important;max-width:none!important;display:flex!important;align-items:center!important;gap:clamp(28px,5vw,64px)!important;margin:0!important;padding:clamp(52px,7vw,88px) max(24px,calc((100% - var(--cfaas-page-width))/2))!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:#f1f5f7!important}
+main>section.about>img,main>section.about>.about-image{flex:1 1 50%!important;width:50%!important;max-width:50%!important;min-width:0!important;min-height:360px!important;height:clamp(300px,36vw,470px)!important;margin:0!important;object-fit:cover!important;border-radius:16px!important}
+main>section.about>.about-text,main>section.about>.form-container{flex:1 1 50%!important;width:50%!important;max-width:560px!important;padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important}
+main>section.about h2{font-size:clamp(1.8rem,3vw,2.55rem)!important;line-height:1.18!important}
+main>section.about p{font-size:1rem!important;line-height:1.8!important}
+main>section.services{width:100%!important;max-width:none!important;margin:0!important;padding:clamp(52px,7vw,88px) max(24px,calc((100% - var(--cfaas-page-width))/2))!important;border-radius:0!important;background:#fff!important;text-align:left!important}
+main>section.services h2{font-size:clamp(1.8rem,3vw,2.5rem)!important}
+main>section.services>p{max-width:760px!important;margin:0 0 28px!important}
+main .service-boxes{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))!important;gap:18px!important}
+main .service-box{width:auto!important;min-width:0!important;min-height:100%!important}
+main>.overview{width:min(var(--cfaas-wide-width),calc(100% - 48px))!important;max-width:var(--cfaas-wide-width)!important;margin:48px auto!important;padding:clamp(22px,3vw,38px)!important;gap:clamp(24px,4vw,52px)!important;border-radius:20px!important}
+main>.overview>img{flex:1 1 48%!important;width:48%!important;max-width:48%!important;min-height:360px!important;height:100%!important;object-fit:cover!important}
+main>.overview>.overview-text{flex:1 1 48%!important;width:auto!important;max-width:560px!important;padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important}
+main>.overview>.overview-text h1{font-size:clamp(2rem,3.5vw,3rem)!important}
+main>.overview>.overview-text p{font-size:1rem!important;line-height:1.8!important}
+main>.insights-hero,main>.updates-hero,main>.article-hero{min-height:390px!important;margin-bottom:36px!important}
+main>.insights-hero h1,main>.updates-hero h1,main>.article-hero h1{max-width:850px!important;font-size:clamp(2.2rem,4.5vw,3.6rem)!important}
+main>.insights-hero p,main>.updates-hero p,main>.article-hero p{max-width:780px!important}
+main>.article-layout,main>.featured-article,main>.updates-grid,main>.updates-intro,main>.action-panel,main>.article-meta{width:min(var(--cfaas-page-width),calc(100% - 48px))!important;max-width:var(--cfaas-page-width)!important}
+main>.article-layout{display:grid!important;grid-template-columns:minmax(0,1fr) 260px!important;gap:42px!important}
+main>.featured-article{margin-top:0!important}
+main>.updates-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:22px!important}
+main>.updates-intro{font-size:1.05rem!important;margin-top:0!important;margin-bottom:32px!important}
+main>.action-panel{padding:clamp(22px,3vw,34px)!important}
+main>section:not(.hero):not(.about):not(.services):not(.insights-hero):not(.updates-hero):not(.article-hero){scroll-margin-top:100px}
+main>.back-link{display:block!important;padding-top:30px!important;margin-bottom:20px!important}
+@media(max-width:760px){
+ main{padding-bottom:42px!important}main>*{width:calc(100% - 32px)!important}
+ main>section.hero,main>section.insights-hero,main>section.updates-hero,main>section.article-hero{width:100%!important;min-height:380px!important;padding:62px 22px!important}
+ main>section.about{width:100%!important;flex-direction:column!important;align-items:stretch!important;padding:42px 22px!important}
+ main>section.about>img,main>section.about>.about-image{width:100%!important;max-width:100%!important;min-height:240px!important;height:280px!important}
+ main>section.about>.about-text,main>section.about>.form-container{width:100%!important;max-width:none!important}
+ main>section.services{width:100%!important;padding:44px 22px!important}
+ main>.overview{width:calc(100% - 32px)!important;flex-direction:column!important;padding:18px!important;margin:26px auto!important}
+ main>.overview>img{width:100%!important;max-width:100%!important;min-height:230px!important;height:260px!important}
+ main>.overview>.overview-text{max-width:none!important}
+ main>.article-layout{grid-template-columns:1fr!important;gap:24px!important}
+ main>.updates-grid{grid-template-columns:1fr!important}
+}
+@media(max-width:520px){
+ main>*{width:calc(100% - 28px)!important}
+ main>section.hero,main>section.insights-hero,main>section.updates-hero,main>section.article-hero{padding:52px 18px!important}
+ main>section.about,main>section.services{padding:36px 18px!important}
+ main>.overview{width:calc(100% - 24px)!important}
+}
