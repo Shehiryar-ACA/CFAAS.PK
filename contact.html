@@ -284,7 +284,7 @@
             font-size: 14px;
         }
     </style>
-    <link rel="stylesheet" href="asset/cfaas-refresh.css?v=20261210b">
+    <link rel="stylesheet" href="asset/cfaas-refresh.css?v=20261214a">
 </head>
 <body>
     <header>
@@ -299,7 +299,7 @@
                 <a href="index.html">Home</a>
             </div>
             <div class="nav-item">
-                <a href="#">About Us</a>
+                <a href="#">About</a>
                 <div class="dropdown">
                     <a href="about_overview.html">Overview</a>
                     <a href="about_leadership.html">Leadership</a>
@@ -323,7 +323,7 @@
                 </div>
             </div>
             <div class="nav-item">
-                <a href="contact.html">Contact Us</a>
+                <a class="nav-cta" href="contact.html">Contact CFAAS</a>
             </div>
         </nav>
     </header>
@@ -399,9 +399,39 @@
         </section>
     </main>
 
-    <footer>
-        <p>&copy; 2025 CFAAS Chartered Financial Accounting and Advisory Services. All rights reserved.</p>
-            <a class="cfaas-social" href="https://www.linkedin.com/company/cfaas-pk/home/?viewAsMember=true" target="_blank" rel="noopener noreferrer" aria-label="Visit CFAAS on LinkedIn">Connect with CFAAS on LinkedIn</a>
-    </footer>
+    <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" aria-label="CFAAS home"><img src="asset/logo.jpg" alt="CFAAS"></a>
+          <p>Chartered Financial Accounting and Advisory Services. Professional audit support, accounting and outsourced finance services.</p>
+        </div>
+        <div class="footer-column">
+          <h3>Explore</h3>
+          <a href="about_overview.html">About CFAAS</a>
+          <a href="services_audit_assurance.html">Audit Support</a>
+          <a href="services_accounting.html">Accounting</a>
+          <a href="services_outsourcing.html">Outsourcing</a>
+          <a href="resources_blogs.html">Insights &amp; Articles</a>
+        </div>
+        <div class="footer-column">
+          <h3>Get in touch</h3>
+          <a href="contact.html">Contact page</a>
+          <a href="mailto:admin@cfaas.com.pk">admin@cfaas.com.pk</a>
+          <a href="mailto:shehiryar@cfaas.com.pk">shehiryar@cfaas.com.pk</a>
+          <a href="https://www.linkedin.com/company/cfaas-pk/home/?viewAsMember=true" target="_blank" rel="noopener noreferrer">CFAAS on LinkedIn</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span class="copyright-year">2026</span> CFAAS. All rights reserved.</span>
+        <span>Chartered Financial Accounting &amp; Advisory Services</span>
+      </div>
+    </div>
+  </footer>
+<script>
+    document.querySelectorAll(".copyright-year").forEach(function (element) {
+      element.textContent = new Date().getFullYear();
+    });
+  </script>
 </body>
 </html>
