@@ -551,3 +551,70 @@ main>.back-link{display:block!important;padding-top:30px!important;margin-bottom
  main>section.about,main>section.services{padding:36px 18px!important}
  main>.overview{width:calc(100% - 24px)!important}
 }
+
+
+/* About pages: align their full-width hero, typography and spacing with the CFAAS homepage */
+.about-page{background:#fff!important}
+.about-page main{width:100%!important;max-width:none!important;margin:0!important;padding:0!important;flex:1 0 auto}
+.about-page .about-hero{position:relative;isolation:isolate;display:flex;align-items:center;min-height:500px;padding:82px 24px;color:#fff;background:#10243a url("homepage-theme.jpg") center 44%/cover no-repeat}
+.about-page .about-hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(8,24,41,.94) 0%,rgba(12,32,51,.82) 50%,rgba(12,32,51,.34) 100%)}
+.about-page .about-hero-inner{width:min(1160px,100%);margin:0 auto}
+.about-page .about-eyebrow{display:inline-flex;align-items:center;gap:10px;margin:0 0 18px;color:#9be5df;font-size:12px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
+.about-page .about-eyebrow:before{content:"";width:30px;height:2px;background:#16a6a0}
+.about-page .about-hero h1{max-width:790px;margin:0 0 20px;color:#fff;font-size:clamp(2.5rem,5vw,4.25rem);font-weight:750;line-height:1.1;letter-spacing:-.035em}
+.about-page .about-hero p:not(.about-eyebrow){max-width:690px;margin:0;color:rgba(255,255,255,.86);font-size:clamp(1.05rem,1.8vw,1.2rem);line-height:1.75}
+.about-page .about-hero-actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:30px}
+.about-page .about-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 21px;border-radius:8px;background:#16a6a0;color:#fff!important;font-size:14px;font-weight:750;text-decoration:none}
+.about-page .about-btn:hover{background:#10847f;color:#fff!important}
+.about-page .about-btn.secondary{border:1px solid rgba(255,255,255,.55);background:transparent}
+.about-page .about-proofbar{background:#0a1929;color:#fff}
+.about-page .about-proof-items{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;width:min(1160px,calc(100% - 48px));margin:0 auto;padding:22px 0}
+.about-page .about-proof-item{display:flex;align-items:center;gap:13px;color:rgba(255,255,255,.86);font-size:13px;font-weight:650}
+.about-page .about-proof-mark{display:grid;place-items:center;flex:0 0 34px;height:34px;border:1px solid rgba(22,166,160,.65);border-radius:50%;color:#75d8d1}
+.about-page .about-section{padding:84px 24px}
+.about-page .about-section.soft{background:#f4f7f9}
+.about-page .about-inner{width:min(1160px,100%);margin:0 auto}
+.about-page .about-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:58px}
+.about-page .about-photo{min-height:390px;overflow:hidden;border-radius:18px;background:#e8eef2;box-shadow:0 18px 48px rgba(16,36,58,.1)}
+.about-page .about-photo img{display:block;width:100%;height:100%;min-height:390px;object-fit:cover;border-radius:0}
+.about-page .about-copy h2,.about-page .about-section-heading h2{margin:0 0 18px;color:#10243a;font-size:clamp(2rem,3.5vw,2.75rem);line-height:1.15;letter-spacing:-.03em}
+.about-page .about-copy p,.about-page .about-section-heading p{margin:0 0 15px;color:#617181;font-size:16px;line-height:1.8}
+.about-page .about-section-heading{max-width:760px;margin:0 0 38px}
+.about-page .about-values{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.about-page .about-value{padding:25px;background:#fff;border:1px solid #dce5ea;border-radius:14px}
+.about-page .about-value .value-mark{display:grid;place-items:center;width:42px;height:42px;margin-bottom:18px;border-radius:11px;background:#e4f5f3;color:#10847f;font-weight:800}
+.about-page .about-value h3{margin:0 0 9px;color:#10243a;font-size:18px}
+.about-page .about-value p{margin:0;color:#617181;font-size:14px;line-height:1.7}
+.about-page .about-cta{padding:62px 24px;background:#10243a;color:#fff}
+.about-page .about-cta-inner{display:flex;align-items:center;justify-content:space-between;gap:28px;width:min(1160px,100%);margin:0 auto}
+.about-page .about-cta h2{max-width:700px;margin:0 0 10px;color:#fff;font-size:clamp(1.8rem,3vw,2.4rem)}
+.about-page .about-cta p{margin:0;color:rgba(255,255,255,.76)}
+.about-page .leader-card{display:grid;grid-template-columns:minmax(280px,.82fr) 1.18fr;gap:48px;align-items:center;padding:30px;border:1px solid #dce5ea;border-radius:18px;background:#fff;box-shadow:0 14px 36px rgba(16,36,58,.08)}
+.about-page .leader-photo{min-height:440px;overflow:hidden;border-radius:14px;background:#e8eef2}
+.about-page .leader-photo img{display:block;width:100%;height:100%;min-height:440px;object-fit:cover;border-radius:0}
+.about-page .leader-copy h2{margin:0 0 8px;color:#10243a;font-size:clamp(1.8rem,3vw,2.4rem)}
+.about-page .leader-role{margin:0 0 20px;color:#10847f;font-weight:750}
+.about-page .leader-copy p{margin:0 0 15px;color:#617181;line-height:1.8}
+.about-page .leader-note{margin-top:24px;padding:17px 19px;border-left:3px solid #16a6a0;background:#f4f7f9;color:#526475;font-size:14px}
+.about-page .site-footer{margin-top:0;padding:44px 24px 24px;background:#091725!important;color:rgba(255,255,255,.76)!important;text-align:left}
+.about-page .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:45px;width:min(1160px,100%);margin:0 auto;padding-bottom:30px}
+.about-page .footer-brand img{width:175px;margin-bottom:16px}
+.about-page .footer-brand p{max-width:390px;margin:0;color:rgba(255,255,255,.76);font-size:13px}
+.about-page .footer-column h3{margin:0 0 14px;color:#fff;font-size:14px}
+.about-page .footer-column a{display:block;width:fit-content;margin:8px 0;color:rgba(255,255,255,.72)!important;font-size:13px;text-decoration:none}
+.about-page .footer-column a:hover{color:#8de0da!important}
+.about-page .footer-bottom{display:flex;justify-content:space-between;gap:20px;width:min(1160px,100%);margin:0 auto;padding-top:20px;border-top:1px solid rgba(255,255,255,.13);font-size:12px}
+@media(max-width:760px){
+ .about-page .about-hero{min-height:450px;padding:68px 20px;background-position:58% center}
+ .about-page .about-hero:before{background:linear-gradient(90deg,rgba(8,24,41,.94),rgba(8,24,41,.72))}
+ .about-page .about-proof-items{grid-template-columns:1fr;gap:14px;padding:19px 0}
+ .about-page .about-section{padding:62px 20px}
+ .about-page .about-grid,.about-page .leader-card{grid-template-columns:1fr;gap:28px}
+ .about-page .about-photo,.about-page .about-photo img{min-height:280px;max-height:360px}
+ .about-page .leader-photo,.about-page .leader-photo img{min-height:300px;max-height:420px}
+ .about-page .about-values{grid-template-columns:1fr}
+ .about-page .about-cta-inner{align-items:flex-start;flex-direction:column}
+ .about-page .footer-grid{grid-template-columns:1fr 1fr;gap:28px}
+ .about-page .footer-brand{grid-column:1/-1}
+ .about-page .footer-bottom{flex-direction:column;gap:7px}
+}
