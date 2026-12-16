@@ -1,328 +1,39 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About CFAAS | Accounting, Audit Support and Advisory</title>
-    <meta name="description" content="Learn about CFAAS, its Pakistan-based team, international service delivery and commitment to dependable accounting and audit support.">
-    <meta name="theme-color" content="#10243A">
-    <link rel="icon" href="/asset/cfaas-browser-icon-20261216.ico" type="image/x-icon">
-    <style>
-        html, body {
-            margin: 0;
-            padding: 0;
-            height: 100%;
-        }
-
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f5f5f5;
-            display: flex;
-            flex-direction: column;
-            min-height: 100vh;
-        }
-
-        header {
-            background-color: #003366;
-            color: white;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 10px 20px;
-            position: fixed;
-            width: 100%;
-            top: 0;
-            z-index: 1000;
-        }
-
-        .logo-container {
-            display: flex;
-            align-items: center;
-        }
-
-        .logo-icon {
-            width: 40px;
-            height: auto;
-            margin-right: 10px;
-        }
-
-        .logo img {
-            width: 150px;
-            height: auto;
-        }
-
-        nav {
-            display: flex;
-        }
-
-        .nav-item {
-            margin: 0 20px;
-            position: relative; /* Added to position the dropdown */
-        }
-
-        .nav-item a {
-            color: white;
-            text-decoration: none;
-            padding: 10px 15px;
-            display: inline-block;
-        }
-
-        .nav-item a:hover {
-            background-color: #00509e;
-            border-radius: 5px;
-        }
-
-        .dropdown {
-            display: none;
-            position: absolute;
-            top: 40px; /* Adjust this value as needed */
-            left: 0;
-            background-color: white;
-            color: black;
-            min-width: 200px;
-            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
-            border-radius: 5px;
-            z-index: 1000; /* Ensures dropdown is on top of other elements */
-        }
-
-        .dropdown a {
-            display: block;
-            padding: 10px;
-            text-decoration: none;
-            color: #333;
-        }
-
-        .dropdown a:hover {
-            background-color: #f0f0f0;
-        }
-
-        .nav-item:hover .dropdown {
-            display: block;
-        }
-
-        main {
-            margin-top: 80px;
-            padding: 20px;
-            max-width: 1200px;
-            margin: 80px auto;
-            flex: 1;
-        }
-
-        .overview {
-            display: flex;
-            justify-content: space-between;
-            gap: 20px;
-            margin-bottom: 40px;
-        }
-
-        .overview img {
-            width: 50%;
-            border-radius: 10px;
-            height: auto;
-        }
-
-        .overview-text {
-            width: 48%;
-            background-color: #e0e0e0;
-            padding: 20px;
-            border-radius: 10px;
-        }
-
-        .overview-text h1 {
-            color: orange;
-            margin-bottom: 20px;
-        }
-
-        .overview-text p {
-            margin-bottom: 15px;
-        }
-
-        .contact-button {
-            display: inline-block;
-            margin-top: 20px;
-            padding: 10px 20px;
-            background-color: orange;
-            color: white;
-            text-decoration: none;
-            font-weight: bold;
-            border-radius: 5px;
-            text-align: center;
-            cursor: pointer;
-        }
-
-        .contact-button:hover {
-            background-color: darkorange;
-        }
-
-        .services {
-            text-align: center;
-            margin-bottom: 40px;
-        }
-
-        .services h2 {
-            color: orange;
-            margin-bottom: 5px;
-        }
-
-        .services p {
-            margin-bottom: 20px;
-        }
-
-        .service-boxes {
-            display: flex;
-            gap: 20px;
-            flex-wrap: wrap;
-            justify-content: center;
-        }
-
-        .service-box {
-            width: 23%;
-            padding: 20px;
-            background-color: white;
-            border: 1px solid #ddd;
-            border-radius: 10px;
-            text-align: center;
-            cursor: pointer;
-            transition: 0.3s;
-        }
-
-        .service-box:hover {
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-        }
-
-        .service-box h3 {
-            color: #003366;
-            margin-bottom: 10px;
-        }
-
-        .service-box p {
-            margin: 0;
-        }
-
-        footer {
-            background-color: #003366;
-            color: white;
-            text-align: center;
-            padding: 15px 0;
-            margin-top: auto;
-        }
-    </style>
-    <link rel="stylesheet" href="asset/cfaas-refresh.css?v=20261214d">
-</head>
-<body>
-    <header>
-        <div class="logo-container">
-            <img class="logo-icon" src="asset/Icon.ico" alt="CFAAS Icon">
-            <div class="logo">
-                <img src="asset/logo.jpg" alt="CFAAS Logo">
-            </div>
-        </div>
-        <nav>
-            <div class="nav-item">
-                <a href="index.html">Home</a>
-            </div>
-            <div class="nav-item">
-                <a href="#">About</a>
-                <div class="dropdown">
-                    <a href="about_overview.html">Overview</a>
-                    <a href="about_leadership.html">Leadership</a>
-                </div>
-            </div>
-            <div class="nav-item">
-                <a href="#">Services</a>
-                <div class="dropdown">
-                    <a href="services_audit_assurance.html">Audit & Assurance</a>
-                    <a href="services_accounting.html">Accounting</a>
-                    <a href="services_advisory.html">Advisory & Compliance</a>
-                    <a href="services_outsourcing.html">Outsourcing & Back Office</a>
-                </div>
-            </div>
-            <div class="nav-item">
-                <a href="#">Resources</a>
-                <div class="dropdown">
-                    <a href="resources_blogs.html">Blogs</a>
-                    <a href="resources_info.html">Latest Info</a>
-                    <a href="resources_templates.html">Sample Templates</a>
-                </div>
-            </div>
-            <div class="nav-item">
-                <a class="nav-cta" href="contact.html">Contact CFAAS</a>
-            </div>
-        </nav>
-    </header>
-
-    <main>
-        <!-- Overview Section -->
-        <div class="overview">
-            <img src="asset/Overview-theme.jpg" alt="Overview of CFAAS services">
-            <div class="overview-text">
-                <h1>An accounting and advisory delivery partner for international firms</h1>
-                <p>CFAAS is a Pakistan-based Chartered Accountancy practice providing accounting, finance and audit support to businesses and professional firms in the UK, KSA, the Middle East and other international markets. Operating from our offices in Islamabad and Peshawar, our experienced team of partners and staff is committed to providing trusted advice tailored to meet your unique needs.</p>
-                <p>Since our establishment in 2020, CFAAS has built a strong reputation for offering specialist and results-driven solutions to small, medium-sized, and large businesses. With over 10 years of combined expertise gained from leading accounting firms, our partners bring a wealth of knowledge and insight to every engagement. We also hold significant experience in serving large, listed organizations, ensuring top-tier consultancy and accounting services.</p>
-                <p>At CFAAS, our mission is to thoroughly understand your business and add tangible value to your financial affairs. We strive to build long-lasting relationships founded on trust, mutual respect, and a commitment to excellence.</p>
-                <p>We take pride in our proactive, forward-thinking approach and personalized service. Our team goes the extra mile to ensure that every client achieves their goals and receives exceptional results. Whether you need additional bookkeeping capacity, month-end reporting, audit fieldwork assistance or practical financial advisory, CFAAS can work as an extension of your team. For statutory audits, the appointed audit firm retains responsibility for the engagement and audit opinion.</p>
-                <a href="contact.html" class="contact-button">Contact Us</a>
-            </div>
-        </div>
-
-        <!-- Our Services Section -->
-        <section class="services">
-            <h2>Our Services</h2>
-            <p>Find more about our services below</p>
-            <div class="service-boxes">
-                <div class="service-box" onclick="window.location.href='services_audit_assurance.html'">
-                    <h3>Audit & Assurance</h3>
-                    <p>Comprehensive auditing services</p>
-                </div>
-                <div class="service-box" onclick="window.location.href='services_accounting.html'">
-                    <h3>Accounting</h3>
-                    <p>Efficient accounting services for your business</p>
-                </div>
-                <div class="service-box" onclick="window.location.href='services_advisory.html'">
-                    <h3>Advisory & Compliance</h3>
-                    <p>Expert advisory and compliance support</p>
-                </div>
-                <div class="service-box" onclick="window.location.href='services_outsourcing.html'">
-                    <h3>Outsourcing & Back Office</h3>
-                    <p>Optimized back-office solutions</p>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="index.html" aria-label="CFAAS home"><img src="asset/logo.jpg" alt="CFAAS"></a>
-          <p>Chartered Financial Accounting and Advisory Services. Professional audit support, accounting and outsourced finance services.</p>
-        </div>
-        <div class="footer-column">
-          <h3>Explore</h3>
-          <a href="about_overview.html">About CFAAS</a>
-          <a href="services_audit_assurance.html">Audit Support</a>
-          <a href="services_accounting.html">Accounting</a>
-          <a href="services_outsourcing.html">Outsourcing</a>
-          <a href="resources_blogs.html">Insights &amp; Articles</a>
-        </div>
-        <div class="footer-column">
-          <h3>Get in touch</h3>
-          <a href="contact.html">Contact page</a>
-          <a href="mailto:admin@cfaas.com.pk">admin@cfaas.com.pk</a>
-          <a href="mailto:shehiryar@cfaas.com.pk">shehiryar@cfaas.com.pk</a>
-          <a href="https://www.linkedin.com/company/cfaas-pk/home/?viewAsMember=true" target="_blank" rel="noopener noreferrer">CFAAS on LinkedIn</a>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <span>© <span class="copyright-year">2026</span> CFAAS. All rights reserved.</span>
-        <span>Chartered Financial Accounting &amp; Advisory Services</span>
-      </div>
-    </div>
-  </footer>
-<script>
-    document.querySelectorAll(".copyright-year").forEach(function (element) {
-      element.textContent = new Date().getFullYear();
-    });
-  </script>
-</body>
-</html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About CFAAS | Chartered Accountants and International Finance Support</title><meta name="description" content="Discover CFAAS, a Pakistan-based Chartered Accountancy practice supporting businesses and professional firms with accounting, audit fieldwork and outsourced finance.">
+<meta name="theme-color" content="#10243A">
+<link rel="canonical" href="https://www.cfaas.com.pk/about_overview.html">
+<link rel="icon" href="/asset/cfaas-browser-icon-20261216.ico" type="image/x-icon">
+<link rel="stylesheet" href="asset/cfaas-refresh.css?v=20261216-about">
+<style>
+.about-page .nav-cta{background:#16a6a0!important;color:#fff!important;padding:10px 17px!important;border-radius:8px}
+.about-page .nav-cta:hover{background:#10847f!important}
+</style></head><body class="about-page"><header>
+  <div class="logo-container">
+    <img class="logo-icon" src="asset/Icon.ico" alt="">
+    <div class="logo"><a href="index.html" aria-label="CFAAS home"><img src="asset/logo.jpg" alt="CFAAS Chartered Financial Accounting and Advisory Services"></a></div>
+  </div>
+  <nav aria-label="Main navigation">
+    <div class="nav-item"><a href="index.html">Home</a></div>
+    <div class="nav-item"><a href="#">About</a><div class="dropdown"><a href="about_overview.html">Overview</a><a href="about_leadership.html">Leadership</a></div></div>
+    <div class="nav-item"><a href="#">Services</a><div class="dropdown"><a href="services_audit_assurance.html">Audit &amp; Assurance Support</a><a href="services_accounting.html">Accounting</a><a href="services_advisory.html">Advisory &amp; Compliance</a><a href="services_outsourcing.html">Outsourcing &amp; Back Office</a></div></div>
+    <div class="nav-item"><a href="#">Resources</a><div class="dropdown"><a href="resources_blogs.html">Insights &amp; Articles</a><a href="resources_info.html">Latest Information</a><a href="resources_templates.html">Sample Templates</a></div></div>
+    <div class="nav-item"><a class="nav-cta" href="contact.html">Contact CFAAS</a></div>
+  </nav>
+</header>
+<main>
+<section class="about-hero"><div class="about-hero-inner"><p class="about-eyebrow">About CFAAS · Established 2020</p><h1>Professional expertise, built around people and businesses.</h1><p>We are a Pakistan-based Chartered Accountancy practice supporting businesses and professional firms with accounting, finance and audit fieldwork services across the UK, KSA and other international markets.</p><div class="about-hero-actions"><a class="about-btn" href="contact.html">Talk to our team&nbsp; →</a><a class="about-btn secondary" href="services_outsourcing.html">Explore our services</a></div></div></section>
+<section class="about-proofbar"><div class="about-proof-items"><div class="about-proof-item"><span class="about-proof-mark">✓</span><span>Established in 2020</span></div><div class="about-proof-item"><span class="about-proof-mark">◎</span><span>Based in Islamabad and Peshawar</span></div><div class="about-proof-item"><span class="about-proof-mark">↗</span><span>Supporting clients internationally</span></div></div></section>
+<section class="about-section"><div class="about-inner about-grid"><div class="about-photo"><img src="asset/homepage-theme 2.JPG" alt="CFAAS professional finance and accounting environment" loading="lazy"></div><div class="about-copy"><p class="about-eyebrow" style="color:#10847f">Who we are</p><h2>An extension of your finance and professional team.</h2><p>CFAAS is a firm of chartered accountants providing accounting, finance and audit support to businesses and professional practices. From our offices in Islamabad and Peshawar, we work with clients and partner firms across different markets.</p><p>Our work covers bookkeeping, financial accounting, management reporting, audit fieldwork support, compliance and outsourced finance operations. We aim to make complex work easier to manage through clear communication, careful execution and dependable delivery.</p><p>We take time to understand the people, systems and commercial context behind the numbers. That helps us provide support that is practical, proportionate and relevant to each engagement.</p></div></div></section>
+<section class="about-section soft"><div class="about-inner"><div class="about-section-heading"><p class="about-eyebrow" style="color:#10847f">How we work</p><h2>Professional standards. Practical delivery.</h2><p>Good support is more than completing a task. It means understanding what the work is for, keeping communication clear and treating each engagement with care.</p></div><div class="about-values"><article class="about-value"><div class="value-mark">01</div><h3>Quality and care</h3><p>We approach financial information, working papers and reporting with attention to accuracy, evidence and professional standards.</p></article><article class="about-value"><div class="value-mark">02</div><h3>Clear communication</h3><p>We agree scope, responsibilities and timelines early, and keep clients and partner firms informed as work progresses.</p></article><article class="about-value"><div class="value-mark">03</div><h3>Long-term relationships</h3><p>We value consistency, confidentiality and understanding how each client or firm prefers to work.</p></article></div></div></section>
+<section class="about-cta"><div class="about-cta-inner"><div><h2>Looking for a capable finance delivery partner?</h2><p>Tell us what support you need and we can discuss a practical approach.</p></div><a class="about-btn" href="contact.html">Contact CFAAS&nbsp; →</a></div></section>
+</main><footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand"><a href="index.html" aria-label="CFAAS home"><img src="asset/logo.jpg" alt="CFAAS"></a><p>Chartered Financial Accounting and Advisory Services. Professional audit support, accounting and outsourced finance services.</p></div>
+    <div class="footer-column"><h3>Explore</h3><a href="about_overview.html">About CFAAS</a><a href="services_audit_assurance.html">Audit Support</a><a href="services_accounting.html">Accounting</a><a href="services_outsourcing.html">Outsourcing</a><a href="resources_blogs.html">Insights &amp; Articles</a></div>
+    <div class="footer-column"><h3>Get in touch</h3><a href="contact.html">Contact page</a><a href="mailto:admin@cfaas.com.pk">admin@cfaas.com.pk</a><a href="mailto:shehiryar@cfaas.com.pk">shehiryar@cfaas.com.pk</a><a href="https://www.linkedin.com/company/cfaas-pk/home/?viewAsMember=true" target="_blank" rel="noopener noreferrer">CFAAS on LinkedIn</a></div>
+  </div>
+  <div class="footer-bottom"><span>© <span class="copyright-year">2026</span> CFAAS. All rights reserved.</span><span>Chartered Financial Accounting &amp; Advisory Services</span></div>
+</footer>
+<script>document.querySelectorAll(".copyright-year").forEach(function(e){e.textContent=new Date().getFullYear()});</script></body></html>
