@@ -667,3 +667,76 @@ main>.back-link{display:block!important;padding-top:30px!important;margin-bottom
     width:calc(100% - 40px)!important;
   }
 }
+
+
+/* Explicit homepage-matched full-bleed About hero and section widths */
+body.about-page main{
+  display:block!important;
+  box-sizing:border-box!important;
+  width:100%!important;
+  max-width:none!important;
+  margin:0!important;
+  padding:0!important;
+  overflow:visible!important;
+}
+body.about-page main > section{
+  display:block!important;
+  box-sizing:border-box!important;
+  width:100vw!important;
+  max-width:100vw!important;
+  margin-left:calc(50% - 50vw)!important;
+  margin-right:calc(50% - 50vw)!important;
+}
+body.about-page main > .about-hero{
+  position:relative!important;
+  min-height:610px!important;
+  display:flex!important;
+  align-items:center!important;
+  padding:92px max(24px,calc((100vw - 1160px)/2)) 100px!important;
+  color:#fff!important;
+  background-color:#10243a!important;
+  background-image:url("/asset/homepage-theme.jpg")!important;
+  background-position:center 44%!important;
+  background-size:cover!important;
+  background-repeat:no-repeat!important;
+}
+body.about-page main > .about-hero::before{
+  content:""!important;
+  position:absolute!important;
+  inset:0!important;
+  z-index:0!important;
+  background:linear-gradient(90deg,rgba(8,24,41,.94) 0%,rgba(12,32,51,.82) 48%,rgba(12,32,51,.35) 100%)!important;
+}
+body.about-page .about-hero-inner{
+  position:relative!important;
+  z-index:1!important;
+  width:min(1160px,100%)!important;
+  max-width:1160px!important;
+  margin:0 auto!important;
+}
+body.about-page main > .about-proofbar,
+body.about-page main > .about-section,
+body.about-page main > .about-cta{
+  width:100vw!important;
+  max-width:100vw!important;
+}
+body.about-page .about-inner,
+body.about-page .about-proof-items,
+body.about-page .about-cta-inner{
+  width:min(1160px,calc(100% - 48px))!important;
+  max-width:1160px!important;
+  margin-left:auto!important;
+  margin-right:auto!important;
+}
+@media(max-width:760px){
+  body.about-page main > .about-hero{
+    min-height:450px!important;
+    padding:68px 20px!important;
+    background-position:58% center!important;
+  }
+  body.about-page .about-inner,
+  body.about-page .about-proof-items,
+  body.about-page .about-cta-inner{
+    width:calc(100% - 40px)!important;
+  }
+}
